@@ -12,46 +12,46 @@ toc = auto
   section "Official & Planning" {
     | Essential official government entry portals, tourism boards, Schengen visa rules, and weather tracking.
     |
-    | - [Visit Sweden (Official Tourism Portal)](https://visitsweden.com/) - Official national tourist board guide featuring destination highlights, sustainable travel initiatives, and regional itineraries.
-    | - [Migrationsverket (Swedish Migration Agency)](https://www.migrationsverket.se/English/Startpage.html) - Official government portal for Schengen visa entry requirements, visitor permits, and passport regulations.
-    | - [SMHI Weather (Swedish Meteorological and Hydrological Institute)](https://www.smhi.se/en) - Official national weather service providing forecasts, severe wind warnings, and aurora borealis tracking.
+    | - [Visit Sweden (Official Tourism Portal)](https://visitsweden.com/) — Official national tourist board guide featuring destination highlights, sustainable travel initiatives, and regional itineraries.
+    | - [Migrationsverket (Swedish Migration Agency)](https://www.migrationsverket.se/English/Startpage.html) — Official government portal for Schengen visa entry requirements, visitor permits, and passport regulations.
+    | - [SMHI Weather (Swedish Meteorological and Hydrological Institute)](https://www.smhi.se/en) — Official national weather service providing forecasts, severe wind warnings, and aurora borealis tracking.
   }
 
   section "Transportation & Railways" {
     | Navigating national railway networks, intercity high-speed trains, archipelago ferries, and domestic aviation.
     |
-    | - [SJ (Swedish Railways)](https://www.sj.se/en) - Official national railway operator managing high-speed X2000 trains and intercity routes across Sweden.
-    | - [SL Stockholm Public Transport](https://sl.se/en) - Official public transport authority operating Stockholm's metro (T-Bana), commuter rail, trams, and bus networks.
-    | - [Waxholmsbolaget Archipelago Ferries](https://waxholmsbolaget.se/) - Official ferry network operator providing passenger boat services across the Stockholm archipelago.
-    | - [SAS (Scandinavian Airlines)](https://www.flysas.com/) - Major international and domestic carrier connecting Stockholm Arlanda (ARN) with regional airports across the Nordic region.
+    | - [SJ (Swedish Railways)](https://www.sj.se/en) — Official national railway operator managing high-speed X2000 trains and intercity routes across Sweden.
+    | - [SL Stockholm Public Transport](https://sl.se/en) — Official public transport authority operating Stockholm's metro (T-Bana), commuter rail, trams, and bus networks.
+    | - [Waxholmsbolaget Archipelago Ferries](https://waxholmsbolaget.se/) — Official ferry network operator providing passenger boat services across the Stockholm archipelago.
+    | - [SAS (Scandinavian Airlines)](https://www.flysas.com/) — Major international and domestic carrier connecting Stockholm Arlanda (ARN) with regional airports across the Nordic region.
   }
 
   section "Destinations & Regions" {
     section "Stockholm & Stockholm Archipelago" {
-      | - [Visit Stockholm (Official City Portal)](https://www.visitstockholm.com/) - Official municipal visitor guide for exploring the medieval Old Town (Gamla Stan), Vasa Museum, and waterfront districts.
-      | - [Royal Djurgården Administration](https://royaldjurgarden.se/en/) - Official visitor portal for Stockholm's cultural island park, hosting museums, walking trails, and historic gardens.
+      | - [Visit Stockholm (Official City Portal)](https://www.visitstockholm.com/) — Official municipal visitor guide for exploring the medieval Old Town (Gamla Stan), Vasa Museum, and waterfront districts.
+      | - [Royal Djurgården Administration](https://royaldjurgarden.se/en/) — Official visitor portal for Stockholm's cultural island park, hosting museums, walking trails, and historic gardens.
     }
 
     section "Gothenburg & West Coast" {
-      | - [Gothenburg Tourism Portal (Göteborg.com)](https://www.goteborg.com/en) - Official municipal visitor guide for Sweden's scenic west coast, seafood culinary tours, and archipelago ferry connections.
+      | - [Gothenburg Tourism Portal (Göteborg.com)](https://www.goteborg.com/en) — Official municipal visitor guide for Sweden's scenic west coast, seafood culinary tours, and archipelago ferry connections.
     }
 
     section "Swedish Lapland & Arctic" {
-      | - [Swedish Lapland Tourism Portal](https://swedishlapland.com/) - Official regional travel hub for exploring Kiruna, Abisko National Park, ice hotels, and northern lights expeditions.
+      | - [Swedish Lapland Tourism Portal](https://swedishlapland.com/) — Official regional travel hub for exploring Kiruna, Abisko National Park, ice hotels, and northern lights expeditions.
     }
   }
 
   section "Allemansrätten (Right of Public Access)" {
     | Resources for understanding Sweden's constitutional right to roam, camping guidelines, and outdoor ethics.
     |
-    | - [The Right of Public Access (Naturvårdsverket / Swedish Environmental Protection Agency)](https://www.naturvardsverket.se/en/topics/allemansratten/) - Official government guide outlining public access laws for hiking, foraging, and wild camping in Swedish nature.
+    | - [The Right of Public Access (Naturvårdsverket / Swedish Environmental Protection Agency)](https://www.naturvardsverket.se/en/topics/allemansratten/) — Official government guide outlining public access laws for hiking, foraging, and wild camping in Swedish nature.
   }
 
   section "Safety & Emergency Services" {
     | Practical advice on emergency contacts, medical assistance, and mountain safety networks.
     |
-    | - [112 Emergency Hotline](https://www.sosalarm.se/) - Integrated national emergency dispatch number for police (Polisen), fire brigade, and medical ambulance services.
-    | - [Mountain Safety Council of Sweden (Fjällsäkerhetsrådet)](https://www.fjallsakerhetsradet.se/) - Official advisory organization providing alpine safety recommendations, weather tracking, and emergency preparation in northern wilderness areas.
+    | - [112 Emergency Hotline](https://www.sosalarm.se/) — Integrated national emergency dispatch number for police (Polisen), fire brigade, and medical ambulance services.
+    | - [Mountain Safety Council of Sweden (Fjällsäkerhetsrådet)](https://www.fjallsakerhetsradet.se/) — Official advisory organization providing alpine safety recommendations, weather tracking, and emergency preparation in northern wilderness areas.
   }
 
   section "Related Awesome Lists" {
